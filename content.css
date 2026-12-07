@@ -1,0 +1,76 @@
+#frp-panel {
+  position: fixed;
+  z-index: 2147483647;
+  box-sizing: border-box;
+  display: none;
+  flex-direction: column;
+  max-height: 300px;
+  min-width: 320px;
+  background: #ffffff;
+  color: #242424;
+  border: 1px solid #c8c6c4;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  font: 13px/1.4 "Segoe UI", system-ui, sans-serif;
+}
+#frp-panel .frp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  border-bottom: 1px solid #edebe9;
+  font-weight: 600;
+}
+#frp-panel .frp-refresh {
+  font: inherit;
+  font-size: 12px;
+  background: none;
+  border: 1px solid #c8c6c4;
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+  color: #0f6cbd;
+}
+#frp-panel .frp-body {
+  overflow-y: auto;
+  flex: 1 1 auto;
+  padding: 4px 0;
+}
+#frp-panel .frp-item {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+#frp-panel .frp-item:hover,
+#frp-panel .frp-item.frp-sel {
+  background: #eef5fb;
+}
+#frp-panel .frp-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#frp-panel .frp-tag {
+  flex: none;
+  font-size: 11px;
+  padding: 0 5px;
+  border-radius: 3px;
+  background: #edebe9;
+  color: #605e5c;
+}
+#frp-panel .frp-msg {
+  padding: 10px;
+  color: #605e5c;
+}
+#frp-panel .frp-error {
+  color: #a4262c;
+}
+#frp-panel .frp-foot {
+  padding: 4px 10px;
+  font-size: 11px;
+  color: #605e5c;
+  border-top: 1px solid #edebe9;
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fabric Repo Picker</title>
+  <style>
+    body { font: 13px "Segoe UI", system-ui, sans-serif; width: 340px; margin: 12px; color: #242424; }
+    label { display: block; font-weight: 600; margin-top: 10px; }
+    input { width: 100%; box-sizing: border-box; padding: 6px; margin-top: 4px; border: 1px solid #c8c6c4; border-radius: 4px; font: inherit; }
+    button { margin-top: 12px; margin-right: 6px; padding: 6px 12px; font: inherit; cursor: pointer; }
+    .hint { font-size: 11px; color: #605e5c; margin-top: 4px; }
+    #status { margin-top: 10px; color: #605e5c; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <label for="org">GitHub organization</label>
+  <input id="org" placeholder="organization name on GitHub" autocomplete="off" spellcheck="false">
+
+  <label for="token">GitHub token (fine-grained, read-only)</label>
+  <input id="token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+  <div class="hint">Optional. Only needed for private repositories. Stored locally in your browser and only sent to api.github.com.</div>
+
+  <label for="filter">Repository name filter (optional)</label>
+  <input id="filter" placeholder="leave empty to show all repositories" autocomplete="off" spellcheck="false">
+
+  <button id="save">Save</button>
+  <button id="test">Save and test</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
